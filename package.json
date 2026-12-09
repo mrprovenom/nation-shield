@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "scripts": { "dev": "vite --host 0.0.0.0", "build": "node build.mjs", "start": "node --env-file-if-exists=.env server/index.js", "configure-gemini": "node set-gemini-key.mjs", "deploy:cloud-run": "node deploy-cloud-run.mjs" },
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "node build.mjs", "test": "node --test", "test:coverage": "node --experimental-test-coverage --test", "start": "node --env-file-if-exists=.env server/index.js", "configure-gemini": "node set-gemini-key.mjs", "deploy:cloud-run": "node deploy-cloud-run.mjs" },
   "dependencies": { "@google/genai": "^1.0.0", "express": "^5.1.0", "lucide-react": "^0.468.0", "multer": "^2.5.0", "react": "^19.0.0", "react-dom": "^19.0.0" },
   "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^6.0.5" }
 }

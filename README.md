@@ -15,6 +15,10 @@ PowerShell may block the `npm.ps1` shim due to its execution policy. Use the `.c
 
 The API key is read only by the server. Never add a real key to frontend source, commit it, or paste it into chat. `.env.example` contains placeholders only. The local `.env` file is plaintext on disk, so use it only on a trusted development machine. Gemini structures text and media, assesses visible image/audio quality, transcribes intelligible speech, and preserves uncertain details for a human reviewer. Use Google Secret Manager for Cloud Run.
 
+## Tests and continuous integration
+
+Run `npm test` to exercise the API health, security headers, empty and oversized report validation, unsupported media rejection, and upload size limits. Tests use a local placeholder key and do not call Gemini.
+
 ## Deploy to Cloud Run
 
 1. Sign in on this computer with `gcloud auth login` and choose the Google Cloud project that has billing enabled.
