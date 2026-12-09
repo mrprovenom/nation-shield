@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+.vercel/
+public/index.html
+public/assets/
+
+.vercel
+.env*

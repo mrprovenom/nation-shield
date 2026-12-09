@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative sample infrastructure observation</title>
+  <desc id="desc">A simple illustration of a utility structure and distant haze. This is not real incident evidence.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8697a5"/><stop offset="1" stop-color="#d6d3c5"/></linearGradient><filter id="smoke"><feGaussianBlur stdDeviation="19"/></filter></defs>
+  <path fill="url(#sky)" d="M0 0h1200v600H0z"/><path fill="#67756f" d="M0 430h1200v170H0z"/><path fill="#354650" d="M410 269h360v211H410z"/><path fill="#50616a" d="M390 253h400v24H390z"/><path fill="#273741" d="M535 329h88v151h-88z"/><path fill="#a6b3ac" d="M461 309h53v49h-53zM666 309h53v49h-53z"/><path d="M617 255c-53-72 58-89 3-145 91 48 13 77 58 111 24 18 6 41-9 52" fill="#d9dfdc" opacity=".6" filter="url(#smoke)"/>
+  <rect x="28" y="28" width="290" height="42" rx="12" fill="#101a25" opacity=".72"/><text x="48" y="56" fill="#f3f6fa" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">ILLUSTRATIVE SAMPLE</text>
+  <text x="48" y="550" fill="#fff" font-family="Arial,sans-serif" font-size="21" opacity=".9">Sample evidence preview · not a real photograph or incident</text>
+</svg>

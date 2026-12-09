@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative sample aerial observation</title>
+  <desc id="desc">A distant, indistinct silhouette in a hazy evening sky. This is an illustration, not real incident evidence.</desc>
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#536b84"/><stop offset=".67" stop-color="#b5b6ac"/><stop offset="1" stop-color="#596f68"/></linearGradient><filter id="haze"><feGaussianBlur stdDeviation="9"/></filter></defs>
+  <path fill="url(#sky)" d="M0 0h1200v600H0z"/><circle cx="925" cy="180" r="82" fill="#f3dfb5" opacity=".55" filter="url(#haze)"/><path fill="#344854" d="M0 434 170 383l145 34 156-68 167 72 194-62 184 46 184-72v267H0z" opacity=".62"/>
+  <g fill="#1c2831" opacity=".58" filter="url(#haze)" transform="translate(600 290)"><ellipse rx="40" ry="14"/><path d="M-100-22h200v10h-200zM-61-58h10v91h-10zM52-58h10v91h-10zM-80-62h48v8h-48zM32-62h48v8h-48z"/></g>
+  <rect x="28" y="28" width="290" height="42" rx="12" fill="#101a25" opacity=".72"/><text x="48" y="56" fill="#f3f6fa" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="2">ILLUSTRATIVE SAMPLE</text>
+  <text x="48" y="550" fill="#fff" font-family="Arial,sans-serif" font-size="21" opacity=".9">Sample evidence preview · not a real photograph or incident</text>
+</svg>

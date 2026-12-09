@@ -1,0 +1,11 @@
+{
+  "name": "NationShield Community Safety",
+  "short_name": "NationShield",
+  "description": "Turn community observations into structured reports for human review.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#edf1f4",
+  "theme_color": "#eef2f5",
+  "orientation": "any",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
